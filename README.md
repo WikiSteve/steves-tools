@@ -1,6 +1,6 @@
 # Steve’s Tools
 
-Reusable tools and skills for Android handsets, emulators, and build workflows.
+A shared home for reusable skills, scripts, utilities, and example workflows that can be public. Give each tool or skill its own directory as the collection grows.
 
 ## Screen observer
 
@@ -11,10 +11,10 @@ skill will be integrated here after handset and emulator acceptance.
 
 ## Changes
 
-Use one branch per change and open a pull request against `main`. Include
-the affected devices, the exact revision tested, and a concise test result.
-For Hands soak runs, note the goals completed, where the observer saved time,
-missed or stale events, and any changes that improved the next run.
+Swarm changes come together on `main`. Keep changes scoped and include a
+short usage example or test result when it helps. For Hands soak runs,
+record what saved time, missed or stale events, and what improved the
+next run.
 
 Keep real screenshots, phone identifiers, personal data, credentials, and
 local deployment settings out of this repository. Use generated fixtures and
